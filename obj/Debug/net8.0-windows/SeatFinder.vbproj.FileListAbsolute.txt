@@ -1,0 +1,14 @@
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\bin\Debug\net8.0-windows\SeatFinder.exe
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\bin\Debug\net8.0-windows\SeatFinder.deps.json
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\bin\Debug\net8.0-windows\SeatFinder.runtimeconfig.json
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\bin\Debug\net8.0-windows\SeatFinder.dll
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\bin\Debug\net8.0-windows\SeatFinder.pdb
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.AssemblyInfoInputs.cache
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.AssemblyInfo.vb
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.vbproj.CoreCompileInputs.cache
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.dll
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\refint\SeatFinder.dll
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.pdb
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\SeatFinder.genruntimeconfig.cache
+C:\Users\tanju\OneDrive\Pictures\MSU\VbTest\SeatFinder\obj\Debug\net8.0-windows\ref\SeatFinder.dll
